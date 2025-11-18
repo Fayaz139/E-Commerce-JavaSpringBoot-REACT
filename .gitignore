@@ -1,0 +1,21 @@
+/.metadata/
+# backend - Maven
+/E-CommerceBackend/target/
+/E-CommerceBackend/.mvn/
+/E-CommerceBackend/target/
+!/.mvn/wrapper/maven-wrapper.jar
+
+# IDEs
+/.idea/
+/.vscode/
+/*.iml
+/E-CommerceBackend/.project
+/E-CommerceBackend/.classpath
+/E-CommerceBackend/.settings/
+
+# OS
+.DS_Store
+
+# secrets & logs
+.env
+*.log
